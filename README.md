@@ -34,26 +34,39 @@ Here I showcase modern frontend practices and demonstrate my approach to archite
 
 ---
 
-## Email Sending Setup with GitHub Actions
-The project configured to send emails by securely managing environment keys through GitHub Actions.
-A dedicated workflow file was created to generate the .env file during the CI/CD process. 
-This workflow automatically injects the required service keys (stored as GitHub Actions secrets) into the environment at build time.
+## 🚀 Getting Started
 
-## How it works
-- The sensitive keys are stored in GitHub Actions Secrets within the repository settings.
+Requires Node.js 20.9 or newer.
 
-- During the workflow run, GitHub Actions creates a temporary .env file and writes those secrets into it.
+```bash
+npm install
+npm start          # development server
+npm run typecheck  # TypeScript check
+npm run build:ci   # production build
+```
 
-- The application then reads these values at runtime, enabling secure email sending without exposing the keys in the repository.
+Push to `main` triggers deployment to GitHub Pages via GitHub Actions.
 
-- Once the workflow finishes, the .env file exists only in the runner environment and is not committed to the repo.
+---
+
+## ✉️ Email sending
+
+The contact form uses [EmailJS](https://www.emailjs.com/). Service ID, template ID and public key are public identifiers by design and stored in `src/config/emailJS.ts`. No secrets are kept in the repository or in GitHub Actions.
+
+---
+
+## 🎨 Icons
+
+Icons are from [Font Awesome Free](https://fontawesome.com/) (CC BY 4.0) and rendered as SVG components via SVGR.
+
+---
 
 ## 📬 Contact
 
 If you enjoyed the project or have ideas for improvement, feel free to reach out:
 
-- ✉️ Email: _[panasik.igor.com@gmail.com]_
-- 💼 LinkedIn: _[www.linkedin.com/in/igor-panasik-351174252]_
+- ✉️ Email: [panasik.igor.com@gmail.com](mailto:panasik.igor.com@gmail.com)
+- 💼 LinkedIn: [www.linkedin.com/in/igor-panasik-351174252](https://www.linkedin.com/in/igor-panasik-351174252/)
 - 🐙 GitHub: [@igorpanasik](https://github.com/igorpanasik)
 
 ---

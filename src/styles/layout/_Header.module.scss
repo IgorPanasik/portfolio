@@ -292,14 +292,11 @@
 			border-radius: 5px;
 			border-color: var(--border-color);
 			cursor: pointer;
-		}
-		i[class*='fa-file-pdf'] {
-			color: red;
-			margin-right: 5px;
-		}
-		i[class*='fa-file-word'] {
-			color: blue;
-			margin-right: 5px;
+
+			svg {
+				color: red;
+				margin-right: 5px;
+			}
 		}
 	}
 }

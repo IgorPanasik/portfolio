@@ -1,6 +1,7 @@
 {
 	"compilerOptions": {
 		"strict": true,
+		"skipLibCheck": true,
 		"outDir": "./dist/",
 		"noImplicitAny": true,
 		"module": "ESNext",
@@ -11,6 +12,10 @@
 		"forceConsistentCasingInFileNames": true,
 		"allowSyntheticDefaultImports": true,
 		"esModuleInterop": true,
+		"noUnusedLocals": true, 
+		"noUnusedParameters": true, 
+		"noFallthroughCasesInSwitch": true,
+		"noImplicitReturns": true,
 		"paths": {
 			"@/*": ["./src/*"]
 		}

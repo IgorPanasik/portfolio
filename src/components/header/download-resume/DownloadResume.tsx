@@ -1,4 +1,6 @@
 import resumePdf from '@/assets/data/panasik_igor_resume.pdf';
+import ChevronDownIcon from '@/assets/icons/chevron-down.svg';
+import FilePdfIcon from '@/assets/icons/file-pdf.svg';
 import * as styles from '@/styles/layout/_Header.module.scss';
 import { useEffect, useRef } from 'react';
 import { CSSTransition } from 'react-transition-group';
@@ -23,12 +25,12 @@ export const DownloadResume = ({
 	useEffect(() => {
 		const handleClickOutside = (e: MouseEvent) => {
 			if (
-				downloadRef.current &&
+        downloadRef.current &&
 				!downloadRef.current.contains(e.target as Node)
 			) {
 				setDownloadOpen(false);
 			}
-		};
+    };
 
 		document.addEventListener('click', handleClickOutside);
 		return () => document.removeEventListener('click', handleClickOutside);
@@ -73,7 +75,7 @@ export const DownloadResume = ({
 						downloadOpen ? styles['chevron-rotate'] : ''
 					} `}
 					aria-hidden='true'>
-					<i className='fa-solid fa-chevron-down'></i>
+					<ChevronDownIcon />
 				</span>
 			</button>
 			<CSSTransition
@@ -98,7 +100,7 @@ export const DownloadResume = ({
 						role='menuitem'
 						className={styles['header__dropdown-item']}
 						onClick={() => handleDownloadFile(resumePdf, 'resume.pdf')}>
-						<i className='fas fa-file-pdf'></i>
+						<FilePdfIcon />
 						resume.pdf
 					</button>
 				</div>

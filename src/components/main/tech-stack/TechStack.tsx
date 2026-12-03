@@ -1,3 +1,4 @@
+import TagsIcon from '@/assets/icons/tags.svg';
 import { techCategories } from '@/services/techCategories';
 import * as styles from '@/styles/layout/_Tech-Stack.module.scss';
 import { useEffect, useRef } from 'react';
@@ -49,7 +50,7 @@ export default function TechStack() {
 						<ul>
 							{category.techs.map((tech, i) => (
 								<li key={i}>
-									<i className='fa-solid fa-tags'></i>
+									<TagsIcon className={styles.icon} />
 									{tech}
 								</li>
 							))}

@@ -39,6 +39,11 @@ export const buildLoaders = (
 				loader: '@svgr/webpack',
 				options: {
 					icon: true,
+					svgProps: {
+						fill: "currentColor",
+						"aria-hidden": true,
+						focusable: false,
+					},
 					svgoConfig: {
 						plugins: [
 							{

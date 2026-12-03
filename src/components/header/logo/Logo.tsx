@@ -5,7 +5,7 @@ export const Logo = () => {
 		<div className={styles.header__logo}>
 			<a
 				className={styles['header__logo-link']}
-				href='https://igorpanasik.github.io/portfolio-main/'
+				href='https://igorpanasik.github.io/portfolio/'
 				rel='noopener noreferrer'
 			>
 				Panasik<span className={styles['header__logo-divider']}>|</span>Igor

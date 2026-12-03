@@ -17,6 +17,7 @@ export default function Header() {
 			<div className={styles.header__container}>
 				<Logo />
 				<Nav
+					isMobile={isMobile}
 					burgerMenuOpen={burgerMenuOpen}
 					downloadOpen={downloadOpen}
 					setBurgerMenuOpen={setBurgerMenuOpen}

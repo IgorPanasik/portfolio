@@ -1,3 +1,5 @@
+import CircleCheckIcon from '@/assets/icons/circle-check.svg';
+import CircleExclamationIcon from '@/assets/icons/circle-exclamation.svg';
 import * as styles from '@/styles/layout/_Notification.module.scss';
 import { useRef } from 'react';
 import { CSSTransition } from 'react-transition-group';
@@ -32,14 +34,16 @@ export default function Notification({
 		>
 			<p
 				ref={nodeRef}
+				role={type === 'success' ? 'status' : 'alert'}
+				aria-live={type === 'success' ? 'polite' : 'assertive'}
 				className={`${styles.notification} ${
 					type === 'success' ? styles.success : styles.error
 				}`}
 			>
 				{type === 'success' ? (
-					<i className='fa-solid fa-circle-check'></i>
+					<CircleCheckIcon />
 				) : (
-					<i className='fa-solid fa-circle-exclamation'></i>
+					<CircleExclamationIcon />
 				)}
 				{message}
 				<span className={styles.progressBar}></span>

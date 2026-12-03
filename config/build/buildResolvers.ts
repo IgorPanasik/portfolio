@@ -1,14 +1,11 @@
-import path from 'path';
-import { Configuration } from 'webpack';
-import { IBuildOptions } from './types/types';
+import path from "path";
+import { Configuration } from "webpack";
 
-export const buildResolvers = (
-	options: IBuildOptions,
-): Configuration['resolve'] => {
-	return {
-		extensions: ['.tsx', '.ts', '.js'],
-		alias: {
-			'@': path.resolve(process.cwd(), 'src'),
-		},
-	};
+export const buildResolvers = (): Configuration["resolve"] => {
+  return {
+    extensions: [".tsx", ".ts", ".js"],
+    alias: {
+      "@": path.resolve(process.cwd(), "src"),
+    },
+  };
 };
