@@ -5,6 +5,7 @@ import Calculate from "@/assets/images/calc.webp";
 import Converter from "@/assets/images/CC.webp";
 import ContactApi from "@/assets/images/ContactApi.webp";
 import Drum from "@/assets/images/drum.webp";
+import EtchASketch from "@/assets/images/etch-a-sketch.webp";
 import Flower from "@/assets/images/flower.webp";
 import Music from "@/assets/images/music-player.webp";
 import Pomodoro from "@/assets/images/pomodoro.webp";
@@ -105,6 +106,15 @@ export const projects: IProjects[] = [
     desc: "This project provides a clean and user-friendly interface for managing your tasks, enhanced with smooth animations for a delightful user experience. Full Responsive.",
     tools: ["Webpack", "SWC", "React", "TS", "PostCss", "Scss"],
     link: "https://igorpanasik.github.io/modern-todo-list/",
+  },
+
+  {
+    id: uuid(),
+    title: "Etch-A-Sketch",
+    img: EtchASketch,
+    desc: "Interactive drawing app built with HTML, CSS, and JavaScript. Hover to draw on a 16x16 grid, resize the grid up to 100x100, and reset the canvas. Random RGB colors and progressive darkening.",
+    tools: ["HTML", "CSS", "JavaScript"],
+    link: "https://igorpanasik.github.io/Etch-A-Sketch-odin/",
   },
 
   {

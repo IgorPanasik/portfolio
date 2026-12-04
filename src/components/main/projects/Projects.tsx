@@ -6,7 +6,7 @@ import * as styles from "@/styles/layout/_Projects.module.scss";
 import { useEffect, useRef, useState } from "react";
 
 export default function Projects() {
-  const [visibleProjects, setVisibleProjects] = useState(6);
+  const [visibleProjects, setVisibleProjects] = useState(9);
 
   const projectRefs = useRef<(HTMLLIElement | null)[]>([]);
 
@@ -42,7 +42,7 @@ export default function Projects() {
     const firstListItem = projectRefs.current[0];
 
     if (visibleProjects >= projects.length) {
-      setVisibleProjects(6);
+      setVisibleProjects(9);
       setTimeout(() => {
         if (firstListItem) {
           const topPosition = firstListItem.offsetTop - 100;
@@ -50,7 +50,7 @@ export default function Projects() {
         }
       }, 0);
     } else {
-      setVisibleProjects((prevCount) => prevCount + 6);
+      setVisibleProjects((prevCount) => prevCount + 9);
     }
   };
 

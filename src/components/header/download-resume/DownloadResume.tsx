@@ -1,4 +1,5 @@
-import resumePdf from '@/assets/data/panasik_igor_resume.pdf';
+import resumePdfEn from '@/assets/data/panasik_igor_resume.pdf';
+import resumePdfRu from '@/assets/data/panasik_igor_resume_ru.pdf';
 import ChevronDownIcon from '@/assets/icons/chevron-down.svg';
 import FilePdfIcon from '@/assets/icons/file-pdf.svg';
 import * as styles from '@/styles/layout/_Header.module.scss';
@@ -99,9 +100,21 @@ export const DownloadResume = ({
 						type='button'
 						role='menuitem'
 						className={styles['header__dropdown-item']}
-						onClick={() => handleDownloadFile(resumePdf, 'resume.pdf')}>
+						onClick={() =>
+							handleDownloadFile(resumePdfEn, 'Panasik_Igor_Resume_EN.pdf')
+						}>
 						<FilePdfIcon />
-						resume.pdf
+						English
+					</button>
+					<button
+						type='button'
+						role='menuitem'
+						className={styles['header__dropdown-item']}
+						onClick={() =>
+							handleDownloadFile(resumePdfRu, 'Panasik_Igor_Resume_RU.pdf')
+						}>
+						<FilePdfIcon />
+						Russian
 					</button>
 				</div>
 			</CSSTransition>

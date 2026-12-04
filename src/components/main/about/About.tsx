@@ -76,7 +76,7 @@ export const About = () => {
         <a
           className={styles["about__links-item"]}
           target="_blank"
-          href="tg://resolve?domain=The_ManWhoLaughs"
+          href="https://t.me/fountainhead_404"
           rel="noopener noreferrer"
           aria-label="Link for Telegram"
         >
