@@ -1,7 +1,7 @@
 # 🚀 Portfolio
 
 Welcome to my personal portfolio project!  
-Here I showcase modern frontend practices and demonstrate my approach to architecture, build configuration, and animations.
+Here I showcase modern web development practices and demonstrate my approach to architecture, build configuration, and animations.
 
 ---
 

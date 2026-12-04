@@ -27,7 +27,8 @@ interface IProjects {
   img: string;
   desc: string;
   tools: Tools;
-  link: string;
+  link?: string;
+  repo?: string;
 }
 
 export const projects: IProjects[] = [
@@ -44,7 +45,7 @@ export const projects: IProjects[] = [
       "JavaScript (ES6+)",
       "Bootstrap 5",
     ],
-    link: "https://github.com/IgorPanasik/contacts-crud-app",
+    repo: "https://github.com/IgorPanasik/contacts-crud-app",
   },
 
   {
@@ -63,6 +64,7 @@ export const projects: IProjects[] = [
     desc: "A classic tactical naval combat game built from scratch using Modern JavaScript (ES6+), CSS3, and HTML5. This project was developed as a comprehensive educational capstone, transitioning from a single-file application into a highly decoupled, modular enterprise-grade architecture.This implementation was built as part of the JavaScript path from The Odin Project curriculum. Original Lesson Specification: The Odin Project - Battleship",
     tools: ["HTML", "css", "JavaScript", "babel", "jest", "webpack", "eslint"],
     link: "https://igorpanasik.github.io/battleship-odin/",
+    repo: "https://github.com/IgorPanasik/battleship-odin",
   },
 
   {
@@ -81,6 +83,7 @@ export const projects: IProjects[] = [
     desc: "Modern weather application. with geolocation and the ability to find out the weather for 5 days. Full Responsive.",
     tools: ["React.js", "Scss", "Vite", "Third-party APIs"],
     link: "https://igorpanasik.github.io/weather-app-react.js/",
+    repo: "https://github.com/IgorPanasik/weather-app-react.js",
   },
 
   {
@@ -97,6 +100,7 @@ export const projects: IProjects[] = [
       "Zod",
     ],
     link: "https://igorpanasik.github.io/currency-converter-react.js/",
+    repo: "https://github.com/IgorPanasik/currency-converter-react.js",
   },
 
   {
@@ -106,6 +110,7 @@ export const projects: IProjects[] = [
     desc: "This project provides a clean and user-friendly interface for managing your tasks, enhanced with smooth animations for a delightful user experience. Full Responsive.",
     tools: ["Webpack", "SWC", "React", "TS", "PostCss", "Scss"],
     link: "https://igorpanasik.github.io/modern-todo-list/",
+    repo: "https://github.com/IgorPanasik/modern-todo-list",
   },
 
   {
@@ -115,6 +120,7 @@ export const projects: IProjects[] = [
     desc: "Interactive drawing app built with HTML, CSS, and JavaScript. Hover to draw on a 16x16 grid, resize the grid up to 100x100, and reset the canvas. Random RGB colors and progressive darkening.",
     tools: ["HTML", "CSS", "JavaScript"],
     link: "https://igorpanasik.github.io/Etch-A-Sketch-odin/",
+    repo: "https://github.com/IgorPanasik/Etch-A-Sketch-odin",
   },
 
   {
@@ -124,6 +130,7 @@ export const projects: IProjects[] = [
     desc: "Modern and simple stopwatch application, intuitive and fully responsive.",
     tools: ["React.js", "Scss", "Vite"],
     link: "https://igorpanasik.github.io/stopwatch-react.js/",
+    repo: "https://github.com/IgorPanasik/stopwatch-react.js",
   },
 
   {
@@ -133,6 +140,7 @@ export const projects: IProjects[] = [
     desc: "Modern Pomodoro timer application, with the ability to change the mode and with a sound signal. Full Responsive.",
     tools: ["React.js", "Scss", "Vite"],
     link: "https://igorpanasik.github.io/pomodoro-timer-react.js/",
+    repo: "https://github.com/IgorPanasik/pomodoro-timer-react.js",
   },
 
   {
@@ -142,6 +150,7 @@ export const projects: IProjects[] = [
     desc: "Modern, exciting drum machine with different melodies and settings. Full Responsive.",
     tools: ["React.js", "Scss", "Vite"],
     link: "https://igorpanasik.github.io/drum-machine-react.js/",
+    repo: "https://github.com/IgorPanasik/drum-machine-react.js",
   },
 
   {
@@ -151,6 +160,7 @@ export const projects: IProjects[] = [
     desc: "A modern and simple application for listening to music, intuitive and fully responsive.",
     tools: ["React.js", "Scss", "Vite"],
     link: "https://igorpanasik.github.io/music-player-react.js/",
+    repo: "https://github.com/IgorPanasik/music-player-react.js",
   },
 
   {
@@ -169,6 +179,7 @@ export const projects: IProjects[] = [
       "Scss",
     ],
     link: "https://blog-app-panasik-igor.netlify.app/",
+    repo: "https://github.com/IgorPanasik/blog-app",
   },
 
   {
@@ -178,6 +189,7 @@ export const projects: IProjects[] = [
     desc: "Modern and simple random quote app, intuitive and fully responsive.",
     tools: ["React.js", "Scss", "Vite"],
     link: "https://igorpanasik.github.io/random-quote-machine-react.js/",
+    repo: "https://github.com/IgorPanasik/random-quote-machine-react.js",
   },
 
   {
@@ -187,6 +199,7 @@ export const projects: IProjects[] = [
     desc: "Modern and simple calculator application, intuitive and fully responsive.",
     tools: ["React.js", "Scss", "Vite"],
     link: "https://igorpanasik.github.io/calculator-react.js/",
+    repo: "https://github.com/IgorPanasik/calculator-react.js",
   },
 
   {
@@ -196,6 +209,7 @@ export const projects: IProjects[] = [
     desc: "Modern and simple, beautiful website for game hosting. Full Responsive.",
     tools: ["HTML", "Scss", "JavaScript"],
     link: "https://igorpanasik.github.io/raidHostGame/",
+    repo: "https://github.com/IgorPanasik/raidHostGame",
   },
 
   {
@@ -205,6 +219,7 @@ export const projects: IProjects[] = [
     desc: "Modern and simple, beautiful Multipages website for Travel. Full Responsive.",
     tools: ["HTML", "Scss", "JavaScript"],
     link: "https://igorpanasik.github.io/MultipagesTravelWebsite/pages/destinations.html",
+    repo: "https://github.com/IgorPanasik/MultipagesTravelWebsite",
   },
 
   {
@@ -214,6 +229,7 @@ export const projects: IProjects[] = [
     desc: "Modern and simple, beautiful Multipages website for Travel. Full Responsive.",
     tools: ["HTML", "Scss", "JavaScript"],
     link: "https://igorpanasik.github.io/Travel/",
+    repo: "https://github.com/IgorPanasik/Travel",
   },
 
   {
@@ -223,5 +239,6 @@ export const projects: IProjects[] = [
     desc: "Modern and simple, beautiful Multipages website a Flower shop. Full Responsive.",
     tools: ["HTML", "Scss", "JavaScript"],
     link: "https://igorpanasik.github.io/FlowerShop/",
+    repo: "https://github.com/IgorPanasik/FlowerShop",
   },
 ];

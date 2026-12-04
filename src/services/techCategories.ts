@@ -3,10 +3,10 @@ export const techCategories = [
 		title: 'Frontend',
 		techs: [
 			'React',
-			'JavaScript(ES6+)',
+			'JavaScript (ES6+)',
 			'TypeScript',
 			'CSS/SCSS',
-			'Tailwindcss',
+			'Tailwind CSS',
 			'Zod',
 			'PostCSS',
 			'Data Structures & Algorithms',
@@ -14,7 +14,18 @@ export const techCategories = [
 	},
 	{
 		title: 'Backend',
-		techs: ['Node.js', 'Express.js', 'MongoDB', 'SQLite', 'Firebase', 'Axios'],
+		techs: [
+			'C#/.NET',
+			'ASP.NET Core Web API',
+			'EF Core',
+			'PostgreSQL',
+			'SQLite',
+			'Node.js',
+			'Express.js',
+			'MongoDB',
+			'Firebase',
+			'REST API',
+		],
 	},
 	{
 		title: 'Tools',
@@ -29,12 +40,12 @@ export const techCategories = [
 			'Vite',
 			'Babel',
 			'SWC',
-			'Yarn, NPM',
+			'Yarn, npm',
 		],
 	},
 	{
-		title: 'Foreign Languages',
+		title: 'Languages',
 
-		techs: ['English Level B1'],
+		techs: ['Russian — native', 'English A2–B1'],
 	},
 ];

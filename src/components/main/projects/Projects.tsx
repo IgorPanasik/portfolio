@@ -1,4 +1,5 @@
 import ArrowUpIcon from "@/assets/icons/arrow-up.svg";
+import GithubIcon from "@/assets/icons/github.svg";
 import GlobeIcon from "@/assets/icons/globe.svg";
 import TagsIcon from "@/assets/icons/tags.svg";
 import { projects } from "@/services/projects";
@@ -86,14 +87,30 @@ export default function Projects() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <GlobeIcon className={styles.icon} />
-                  View On Site
-                </a>
+                <div className={styles.projects__links}>
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${project.title} site`}
+                    >
+                      <GlobeIcon className={styles.icon} />
+                      Site
+                    </a>
+                  )}
+                  {project.repo && (
+                    <a
+                      href={project.repo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${project.title} source code`}
+                    >
+                      <GithubIcon className={styles.icon} />
+                      Code
+                    </a>
+                  )}
+                </div>
               </div>
             </li>
           ))}

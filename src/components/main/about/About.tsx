@@ -26,12 +26,26 @@ export const About = () => {
         <h1 className={styles.about__title}>Frontend Developer</h1>
         <div className={styles.about__wrapper}>
           <p className={styles.about__text}>
-            I am actively involved in web development, constantly striving to
-            improve my skills. I am communicative and open to learning, eager to
-            contribute to real-world projects and collaborate effectively within
-            a team. Building digital experiences with modern technologies.
-            Focused on creating elegant solutions to complex problems. Rank on
-            Codewars 5 kyu.
+            I build web interfaces with React and TypeScript. I have experience
+            with C#/.NET and Node.js, and I want to improve my backend skills on
+            real backend tasks: data models, APIs, and the logic behind the
+            interface. I also learn through RS School and Codewars, where I
+            reached 5 kyu.
+          </p>
+          <p className={styles.about__text}>
+            I built two commercial websites end to end, from code to deployment.
+            I worked directly with clients: requirements, revisions, deadlines.
+            In a team project on Next.js, TypeScript, and PostgreSQL, I used
+            Jira, pull requests, and code review, and fixed hypothesis status
+            logic. For a test assignment I built a fullstack CRUD app with
+            ASP.NET Core.
+          </p>
+          <p className={styles.about__text}>
+            Client work taught me to take feedback and revise without missing
+            deadlines. I write tests with Jest and Vitest and use GitHub Actions
+            for typecheck, build, and deploy. I am looking for a junior frontend
+            role with backend tasks, where I can grow through code review and
+            production tasks.
           </p>
         </div>
       </div>
